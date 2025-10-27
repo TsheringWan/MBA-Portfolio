@@ -1,0 +1,17 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Your Name — MBA Portfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: appendix.qmd
+        text: Appendix
+
+format:
+  html:
+    theme: cosmo       # you can try 'flatly', 'minty', 'litera', etc.
+    toc: false
