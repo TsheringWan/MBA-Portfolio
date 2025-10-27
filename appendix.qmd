@@ -1,0 +1,73 @@
+---
+title: "Appendix: MBA Portfolio Draft and LLM Commentary"
+author: "Tshering Wangmo"
+format:
+  html:
+    toc: true
+    toc-title: "Contents"
+    number-sections: true
+  pdf:
+    pdf-engine: xelatex
+    mainfont: "Times New Roman"
+    fontsize: 12pt
+    geometry: margin=1in
+---
+
+# 1. Introduction
+
+This appendix includes my MBA Portfolio outline, an AI-assisted draft generated with the help of a Large Language Model (LLM), and my personal reflection on the use of AI tools in the writing and revision process. The purpose of this appendix is to demonstrate how LLMs can assist in content organization, language clarity, and idea development — while maintaining academic integrity and personal authorship.
+
+# 2. MBA Portfolio Outline
+
+## 2.1 Introduction
+- Brief background about yourself  
+- Your MBA program details (school, graduation year, focus areas)
+
+## 2.2 Academic Achievements
+- Key coursework and notable projects  
+- Any awards or honors received  
+
+## 2.3 Professional Experience
+- Summary of relevant internships, work experience, or leadership roles  
+- Highlight specific skills and accomplishments  
+
+## 2.4 Key Skills & Competencies
+- Soft skills (communication, leadership, teamwork)  
+- Hard skills (analytics, finance, marketing, etc.)  
+
+## 2.5 Extracurricular Involvement
+- Leadership roles or community engagement  
+- Networking events, conferences, or clubs related to your field  
+
+## 2.6 Future Goals
+- Short-term and long-term career aspirations  
+- How the MBA has prepared you for these goals  
+
+# 3. Sample LLM-Generated Text Draft
+
+> **Tshering Wangmo**  
+> MBA Candidate | University Canada West | Expected Graduation: 2026  
+>
+> I am an MBA candidate at University Canada West, set to graduate in 2026, with a focus on Business Strategy and Analytics. My passion for sustainable business and innovation drives my ambition to leverage leadership and analytical skills to make a meaningful impact in global sustainability and entrepreneurship.
+>
+> **Academic Achievements:**  
+> Throughout my MBA program, I have successfully completed a variety of core and elective courses, including [Course Title 1], [Course Title 2], and [Course Title 3]. These courses have provided me with a solid foundation in [specific skills or concepts learned, e.g., financial analysis, strategic management, etc.]. One of my most notable academic projects involved [Brief Description of Project or Paper], where I [explain briefly what you did or achieved]. This experience reinforced my ability to [key takeaway, e.g., analyze complex business problems, develop actionable solutions, etc.].
+
+> **Professional Experience:**  
+> I have also gained practical experience through internships and professional roles, including a position at [Company Name or Department] where I worked on [Project or Task]. In this role, I [describe responsibilities or contributions], which enhanced my skills in [skills gained, e.g., data analysis, team leadership, project management]. I also contributed to [specific achievement or initiative], which resulted in [positive outcome, e.g., cost savings, process improvement, successful product launch]. These experiences have allowed me to apply theoretical concepts in real-world scenarios and refine my professional skill set.
+
+> **Key Skills & Competencies:**  
+> I possess a strong foundation in both technical and interpersonal skills, including data analysis, marketing communication, strategic planning, and team collaboration. My ability to work effectively in diverse, cross-functional teams has been strengthened through academic and entrepreneurial experiences.
+>
+> **Extracurricular Involvement:**  
+> Beyond academics, I actively engage in business networking and leadership development. I have participated in industry conferences, group simulations, and sustainability workshops, contributing to my holistic understanding of leadership and responsible business.
+>
+> **Future Goals:**  
+> Looking ahead, I aspire to pursue a career in strategic consulting or sustainable business innovation. My MBA education has equipped me with the skills, confidence, and mindset to create positive change across business ecosystems and support the global transition toward ethical, data-driven decision-making.
+
+# 4. Commentary and Reflection on LLM Use
+- I replaced placeholder titles with my real educational and professional background. The LLM outline generated used surface level language and kept blanks so I could fill in my own details.
+- The sample text generated was lengthy and beat around the bush. I simplied and filtered the paragraphs to remove filler words and kept everything short to ensure readability.
+
+---
+
